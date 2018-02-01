@@ -50,9 +50,11 @@ At this point, you can connect to the EHB2 system by navigating your web browser
 
 ## Common error messages
 
+### Problem:
 ```
 ERROR: for mysql  Cannot create container for service mysql: Conflict. The container name "/mysql" is already in use by container "e8d49b803c1b9b0b2e107cd9f612a792fba15a060c39d5304c9f87f8ffb227cc". You have to remove (or rename) that container to be able to reuse that name.
 ```
 
--> Check `docker ps -a` for Docker containers called `mysql`. You need to shut these down and remove them before you can start the EHB2 system. Use `docker kill xxx` to kill the running container (where xxx is the container ID displayed by docker ps), and then use `docker rm xxx` to remove the container.
+### Solution:
+Check `docker ps -a` for Docker containers called `mysql`. You need to shut these down and remove them before you can start the EHB2 system. Use `docker kill xxx` to kill the running container (where xxx is the container ID displayed by docker ps), and then use `docker rm xxx` to remove the container.
 
